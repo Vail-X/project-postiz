@@ -1,0 +1,1 @@
+helm pull oci://ghcr.io/gitroomhq/postiz-helmchart/charts/postiz-app --untar
