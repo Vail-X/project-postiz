@@ -8,7 +8,7 @@ resources:
 helmGlobals:
   chartHome: ../../charts
 helmCharts:
-  - name: postiz-1.0.5
+  - name: postiz-app-1.0.5
     releaseName: postiz
     valuesFile: values.yaml
     namespace: postiz
