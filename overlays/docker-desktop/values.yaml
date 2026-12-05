@@ -65,6 +65,9 @@ affinity: {}
 # PostgreSQL configuration
 postgresql:
   enabled: true
+  image:
+    repository: bitnamilegacy/postgresql
+    tag: "16.4.0-debian-12-r7"
   auth:
     username: postiz
     password: postiz-password
@@ -76,6 +79,9 @@ postgresql:
 # Redis configuration
 redis:
   enabled: true
+  image:
+    repository: bitnamilegacy/redis
+    tag: "7.4.0-debian-12-r2"
   auth:
     password: postiz-redis-password
   master:
